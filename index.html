@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>🪐 Liquid Particle Typography & Morphing</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <canvas id="fluid-canvas"></canvas>
+
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+
+    <div class="header-ui">
+        <h1 class="project-title">Interactive Liquid Typography</h1>
+        <div class="instruction">Stir the mouse to create fluid swirls • Click below to morph</div>
+    </div>
+
+    <div class="controls-container">
+        <div class="controls-glass">
+            <button class="morph-btn active" data-target="I">I</button>
+            <button class="morph-btn active" data-target="HEART">❤️</button>
+            <button class="morph-btn active" data-target="YOU">YOU</button>
+        </div>
+    </div>
+
+    <div class="watermark">@Ammugovi</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
